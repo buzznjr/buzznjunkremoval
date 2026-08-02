@@ -1,2 +1,1 @@
-# buzznjunkremoval
-    Official website for Buzz'N Junk Removal
+Upload these files to your GitHub repository, then connect the repo to Cloudflare Pages.
