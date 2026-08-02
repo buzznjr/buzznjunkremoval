@@ -1,1 +1,1 @@
-Upload these files to your GitHub repository, then connect the repo to Cloudflare Pages.
+Replace assets/logo.png with your logo, then commit and push.
