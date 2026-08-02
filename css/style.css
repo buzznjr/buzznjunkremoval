@@ -20,15 +20,14 @@ body{
 /* -------------------- */
 
 .navbar{
-    position:sticky;
-    top:0;
-    z-index:1000;
-
     display:flex;
     justify-content:space-between;
     align-items:center;
 
-    padding:18px 8%;
+    max-width:1600px;
+    margin:0 auto;
+
+    padding:18px 60px;
 
     background:#111;
 
@@ -44,14 +43,25 @@ body{
     width:340px;
     height:auto;
     display:block;
+    transition:.25s ease;
+}
+
+.nav-logo img:hover{
+    transform:scale(1.03);
+}
+
+.nav-phone{
+    display:flex;
+    align-items:center;
 }
 
 .nav-phone a{
     color:#49ff36;
     text-decoration:none;
     font-size:28px;
-    font-weight:bold;
-    transition:.2s;
+    font-weight:700;
+    white-space:nowrap;
+    transition:.25s;
 }
 
 .nav-phone a:hover{
@@ -63,7 +73,8 @@ body{
 /* -------------------- */
 
 .hero{
-    min-height:85vh;
+
+    min-height:82vh;
 
     display:flex;
     justify-content:center;
@@ -74,17 +85,21 @@ body{
 
     background:
         radial-gradient(circle at top,#173517,#090909);
+
 }
 
 .hero-content{
-    max-width:900px;
+    max-width:1000px;
 }
 
 .hero h1{
-    font-size:84px;
+    font-size:88px;
     color:#56ff3d;
-    margin-bottom:20px;
-    text-shadow:0 0 18px #49ff36;
+    margin-bottom:25px;
+
+    text-shadow:
+        0 0 10px #49ff36,
+        0 0 25px #49ff36;
 }
 
 .hero h2{
@@ -144,7 +159,7 @@ body{
 /* -------------------- */
 
 .services{
-    padding:80px 8%;
+    padding:90px 8%;
 }
 
 .services h2{
@@ -179,7 +194,7 @@ body{
 /* -------------------- */
 
 .about{
-    padding:80px 8%;
+    padding:90px 8%;
     background:#111;
 }
 
@@ -191,7 +206,7 @@ body{
 
 .about ul{
     list-style:none;
-    max-width:600px;
+    max-width:700px;
     margin:auto;
 }
 
@@ -205,7 +220,7 @@ body{
 /* -------------------- */
 
 #quote{
-    padding:80px 8%;
+    padding:90px 8%;
 }
 
 #quote h2{
@@ -284,11 +299,11 @@ footer p{
     .navbar{
         flex-direction:column;
         gap:15px;
-        padding:18px;
+        padding:20px;
     }
 
     .nav-logo img{
-        width:240px;
+        width: 320px;px;
     }
 
     .nav-phone a{
@@ -301,7 +316,7 @@ footer p{
     }
 
     .hero h1{
-        font-size:52px;
+        font-size:54px;
     }
 
     .hero h2{
